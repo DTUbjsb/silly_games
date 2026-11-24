@@ -1,6 +1,8 @@
 # silly_games
 Small silly js/html games for kids. Mainly in Danish or teaching Danish->English
 
+Page: https://dtubjsb.github.io/silly_games/unicorn-adventure/
+
 ## Unicorn Adventure
 
 `unicorn-adventure/` is an unfinished browser-based educational RPG built with Phaser 3. Run it from a local HTTP server (rather than opening the HTML file directly), because the game loads ES modules and JSON data.
